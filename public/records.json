@@ -1,6 +1,6 @@
 {
   "source_url": "https://russwimming.ru/records/junior/",
-  "fetched_at": "2026-11-12T14:21:40Z",
+  "fetched_at": "2026-12-08T17:29:23Z",
   "total_records": 90,
   "categories": [
     {
@@ -621,11 +621,11 @@
           "is_25m_pool": true,
           "athlete": "Мишарина Ксения",
           "roster": null,
-          "result": "4:00.59",
-          "result_seconds": 240.59,
-          "location": "Санкт-Петербург",
-          "date": "2026-11-06",
-          "date_original": "06.11.2026"
+          "result": "3:59.00",
+          "result_seconds": 239.0,
+          "location": "Пекин",
+          "date": "2026-12-01",
+          "date_original": "01.12.2026"
         },
         {
           "discipline": "комплексное плавание 400 м (бассейн 25 м)",
@@ -655,11 +655,11 @@
           "is_25m_pool": true,
           "athlete": "Мишарина Ксения",
           "roster": null,
-          "result": "8:14.46",
-          "result_seconds": 494.46,
-          "location": "Санкт-Петербург",
-          "date": "2026-11-07",
-          "date_original": "07.11.2026"
+          "result": "8:13.99",
+          "result_seconds": 493.99,
+          "location": "Пекин",
+          "date": "2026-12-02",
+          "date_original": "02.12.2026"
         },
         {
           "discipline": "вольный стиль 1500 м (бассейн 25 м)",
@@ -672,11 +672,11 @@
           "is_25m_pool": true,
           "athlete": "Мишарина Ксения",
           "roster": null,
-          "result": "15:42.14",
-          "result_seconds": 942.14,
-          "location": "Казань",
-          "date": "2025-11-10",
-          "date_original": "10.11.2025"
+          "result": "15:37.07",
+          "result_seconds": 937.07,
+          "location": "Пекин",
+          "date": "2026-12-04",
+          "date_original": "04.12.2026"
         },
         {
           "discipline": "4 х 50 м вольный стиль (бассейн 25 м)",
@@ -1287,13 +1287,13 @@
           "distance_m": 100,
           "stroke_id": "freestyle",
           "is_25m_pool": true,
-          "athlete": "Колесников Климент",
+          "athlete": "Прошин Егор",
           "roster": null,
-          "result": "46.11",
-          "result_seconds": 46.11,
-          "location": "Санкт-Петербург",
-          "date": "2018-12-21",
-          "date_original": "21.12.2018"
+          "result": "45.78",
+          "result_seconds": 45.78,
+          "location": "Пекин",
+          "date": "2026-12-01",
+          "date_original": "01.12.2026"
         },
         {
           "discipline": "комплексное плавание 100 м (бассейн 25 м)",
@@ -1372,13 +1372,13 @@
           "distance_m": 200,
           "stroke_id": "freestyle",
           "is_25m_pool": true,
-          "athlete": "Колесников Климент",
+          "athlete": "Щербаков Михаил",
           "roster": null,
-          "result": "1:41.75",
-          "result_seconds": 101.75,
-          "location": "Санкт-Петербург",
-          "date": "2017-12-23",
-          "date_original": "23.12.2017"
+          "result": "1:41.41",
+          "result_seconds": 101.41,
+          "location": "Пекин",
+          "date": "2026-12-04",
+          "date_original": "04.12.2026"
         },
         {
           "discipline": "комплексное плавание 200 м (бассейн 25 м)",
@@ -1408,11 +1408,11 @@
           "is_25m_pool": true,
           "athlete": "Вековищев Григорий",
           "roster": null,
-          "result": "3:36.57",
-          "result_seconds": 216.57,
-          "location": "Казань",
-          "date": "2025-11-09",
-          "date_original": "09.11.2025"
+          "result": "3:33.50",
+          "result_seconds": 213.5,
+          "location": "Пекин",
+          "date": "2026-12-03",
+          "date_original": "03.12.2026"
         },
         {
           "discipline": "комплексное плавание 400 м (бассейн 25 м)",
